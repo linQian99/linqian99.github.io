@@ -44,15 +44,15 @@ body {
 
 .navbar.navbar-light {
   .navbar-brand {
-    font-family: "Cinzel", Georgia, serif;
-    font-size: 0.96rem;
-    font-weight: 600;
-    letter-spacing: 0.14em;
+    font-family: "Gloock", Georgia, serif;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     color: #d1d5db;
 
     .font-weight-bold {
-      font-weight: 600 !important;
+      font-weight: 400 !important;
     }
   }
 
@@ -95,18 +95,18 @@ body {
   animation: editorialFadeIn 0.65s ease-out both;
 
   .post-title {
-    font-family: "Cinzel", Georgia, serif;
-    font-size: clamp(2.9rem, 7.4vw, 5.5rem);
-    font-weight: 800;
+    font-family: "Gloock", Georgia, serif;
+    font-size: clamp(3rem, 7.8vw, 5.8rem);
+    font-weight: 400;
     text-transform: uppercase;
-    letter-spacing: 0.045em;
-    line-height: 1.05;
+    letter-spacing: 0.04em;
+    line-height: 1.04;
     color: #d4d8df;
     margin-top: 0;
     margin-bottom: 1.25rem;
 
     .font-weight-bold {
-      font-weight: 800 !important;
+      font-weight: 400 !important;
       color: inherit;
     }
   }
@@ -169,11 +169,11 @@ body {
 
 article h2,
 .post > h2 {
-  font-family: "Cinzel", Georgia, serif;
-  font-size: 1.12rem;
-  font-weight: 600;
+  font-family: "Gloock", Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 400;
   text-transform: uppercase;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.1em;
   color: #e5e7eb;
   padding-bottom: 0.65rem;
   border-bottom: 1px solid var(--global-divider-color);
@@ -294,10 +294,10 @@ article a,
   margin-top: 1.5rem;
 
   h2.bibliography {
-    font-family: "Cinzel", Georgia, serif;
-    font-size: 1.3rem;
-    font-weight: 600;
-    letter-spacing: 0.12em;
+    font-family: "Gloock", Georgia, serif;
+    font-size: 1.35rem;
+    font-weight: 400;
+    letter-spacing: 0.08em;
     color: rgba(209, 213, 219, 0.28);
     border-top: 1px solid var(--global-divider-color);
     border-bottom: none;
@@ -453,10 +453,10 @@ article a,
     margin-bottom: 1.5rem;
 
     .card-title {
-      font-family: "Cinzel", Georgia, serif;
-      font-size: 1.05rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
+      font-family: "Gloock", Georgia, serif;
+      font-size: 1.1rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       color: #e5e7eb;
     }
