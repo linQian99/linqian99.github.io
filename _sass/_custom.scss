@@ -1,0 +1,539 @@
+/*******************************************************************************
+ * Dark Editorial Minimalist Aesthetic
+ * Inspired by monumental high-contrast serif display + obsidian negative space
+ ******************************************************************************/
+
+@keyframes editorialFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+html,
+body {
+  background-color: var(--global-bg-color);
+  color: var(--global-text-color);
+  font-family: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 300;
+  line-height: 1.78;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(209, 213, 219, 0.2);
+  color: #ffffff;
+}
+
+/* -----------------------------------------------------------------------------
+ * Navigation Bar — Ultra-restrained frosted obsidian with hairline border
+ * -------------------------------------------------------------------------- */
+.navbar {
+  background-color: rgba(13, 16, 20, 0.88) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--global-divider-color) !important;
+  box-shadow: none !important;
+  opacity: 1;
+}
+
+.navbar.navbar-light {
+  .navbar-brand {
+    font-family: "Cinzel", "Bodoni Moda", Georgia, serif;
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #d1d5db;
+
+    .font-weight-bold {
+      font-weight: 600;
+    }
+  }
+
+  .navbar-nav .nav-item .nav-link {
+    font-size: 0.74rem;
+    font-weight: 400;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #7c8594;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: #f3f4f6;
+    }
+  }
+
+  .navbar-nav .nav-item.active > .nav-link {
+    color: #f3f4f6;
+    font-weight: 500;
+  }
+}
+
+#search-toggle {
+  color: #7c8594;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: #f3f4f6;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+ * Monumental Editorial Hero Header
+ * -------------------------------------------------------------------------- */
+.post-header {
+  padding: 4.75rem 0 3.25rem;
+  margin-bottom: 2.75rem;
+  text-align: center;
+  border-bottom: 1px solid var(--global-divider-color);
+  animation: editorialFadeIn 0.65s ease-out both;
+
+  .post-title {
+    font-family: "Cinzel", "Bodoni Moda", Georgia, serif;
+    font-size: clamp(2.5rem, 6.8vw, 4.9rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    line-height: 1.06;
+    color: #d4d8df;
+    margin-top: 0;
+    margin-bottom: 1.15rem;
+
+    .font-weight-bold {
+      font-weight: 700;
+      color: inherit;
+    }
+  }
+
+  .desc,
+  .post-description {
+    font-family: "Inter", "Noto Sans SC", sans-serif;
+    font-size: 0.82rem;
+    font-weight: 300;
+    letter-spacing: 0.12em;
+    color: var(--global-text-color-light);
+    max-width: 42rem;
+    margin: 0 auto;
+    line-height: 1.7;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .post-header {
+    animation: none;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+ * Editorial Typography & Links
+ * -------------------------------------------------------------------------- */
+.post article,
+.post .clearfix {
+  font-size: 0.96rem;
+  color: #c7cdd6;
+
+  p {
+    color: #c7cdd6;
+    margin-bottom: 1.25rem;
+  }
+
+  strong {
+    color: #f3f4f6;
+    font-weight: 500;
+  }
+
+  em {
+    color: #d1d5db;
+  }
+
+  ul {
+    padding-left: 1.2rem;
+    margin-bottom: 1.5rem;
+
+    li {
+      color: #c7cdd6;
+      margin-bottom: 0.55rem;
+
+      &::marker {
+        color: #4b5563;
+      }
+    }
+  }
+}
+
+article h2,
+.post > h2 {
+  font-family: "Cinzel", "Bodoni Moda", Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #e5e7eb;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--global-divider-color);
+  margin-top: 3.25rem;
+  margin-bottom: 1.5rem;
+
+  a {
+    color: inherit;
+    border-bottom: none;
+
+    &:hover {
+      color: #ffffff;
+      text-decoration: none;
+    }
+  }
+}
+
+article a,
+.news a,
+.publications .title a {
+  color: #e5e7eb;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(229, 231, 235, 0.26);
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+
+  &:hover {
+    color: #ffffff;
+    border-bottom-color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+  }
+}
+
+/* Profile portrait (when enabled) */
+.profile {
+  img {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 2px !important;
+    box-shadow: none !important;
+    filter: contrast(1.02);
+  }
+
+  .more-info {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.78rem;
+    color: var(--global-text-color-light);
+    margin-top: 0.75rem;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+ * News Table — Minimalist editorial log
+ * -------------------------------------------------------------------------- */
+.news {
+  margin-bottom: 1rem;
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+
+    tr {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+
+    th {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.76rem;
+      font-weight: 400;
+      letter-spacing: 0.05em;
+      color: #6b7280;
+      white-space: nowrap;
+      vertical-align: top;
+      padding: 0.65rem 1.25rem 0.65rem 0;
+      border-top: none;
+    }
+
+    td {
+      font-size: 0.92rem;
+      color: #c7cdd6;
+      padding: 0.65rem 0;
+      border-top: none;
+      line-height: 1.65;
+    }
+  }
+}
+
+/* -----------------------------------------------------------------------------
+ * Publications — Sharp gallery entries, monochrome venue tags & hairline buttons
+ * -------------------------------------------------------------------------- */
+.bibsearch-form-input {
+  background-color: #11151c !important;
+  color: #e5e7eb !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 2px !important;
+  padding: 0.65rem 0.95rem !important;
+  font-size: 0.88rem !important;
+  letter-spacing: 0.02em;
+  width: 100%;
+  margin-bottom: 1.75rem;
+  transition: border-color 0.2s ease;
+
+  &::placeholder {
+    color: #525b68;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: rgba(229, 231, 235, 0.45) !important;
+  }
+}
+
+.publications {
+  margin-top: 1.5rem;
+
+  h2.bibliography {
+    font-family: "Cinzel", "Bodoni Moda", Georgia, serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: rgba(209, 213, 219, 0.28);
+    border-top: 1px solid var(--global-divider-color);
+    border-bottom: none;
+    padding-top: 1.25rem;
+    margin-top: 2.25rem;
+    margin-bottom: 1.5rem;
+    text-align: right;
+  }
+
+  ol.bibliography {
+    li {
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      .abbr {
+        abbr {
+          background-color: #161b23 !important;
+          color: #cbd5e1 !important;
+          border: 1px solid rgba(255, 255, 255, 0.14);
+          border-radius: 2px !important;
+          font-family: "JetBrains Mono", monospace;
+          font-size: 0.68rem;
+          font-weight: 500;
+          letter-spacing: 0.1em;
+          text-transform: uppercase;
+          padding: 0.25rem 0.6rem;
+          box-shadow: none !important;
+
+          a {
+            color: #cbd5e1 !important;
+            border-bottom: none;
+
+            &:hover {
+              color: #ffffff !important;
+            }
+          }
+        }
+      }
+
+      .title {
+        font-size: 1.02rem;
+        font-weight: 500;
+        color: #f3f4f6;
+        line-height: 1.48;
+        margin-bottom: 0.35rem;
+      }
+
+      .author {
+        font-size: 0.88rem;
+        color: #9ca3af;
+        line-height: 1.6;
+
+        > em {
+          color: #f3f4f6;
+          font-weight: 500;
+          border-bottom: 1px solid rgba(243, 244, 246, 0.55);
+        }
+
+        a {
+          color: #cbd5e1;
+          border-bottom: 1px dashed rgba(203, 213, 225, 0.35);
+
+          &:hover {
+            color: #ffffff;
+            border-bottom-style: solid;
+          }
+        }
+      }
+
+      .periodical {
+        font-size: 0.84rem;
+        color: #6b7280;
+        margin-top: 0.2rem;
+        margin-bottom: 0.6rem;
+      }
+
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+        margin-top: 0.5rem;
+
+        a.btn {
+          font-family: "JetBrains Mono", monospace;
+          font-size: 0.68rem;
+          font-weight: 400;
+          letter-spacing: 0.1em;
+          text-transform: uppercase;
+          color: #cbd5e1;
+          background-color: transparent;
+          border: 1px solid rgba(255, 255, 255, 0.16);
+          border-radius: 2px;
+          padding: 0.22rem 0.72rem;
+          margin: 0;
+          transition:
+            background-color 0.2s ease,
+            color 0.2s ease,
+            border-color 0.2s ease;
+
+          &:hover {
+            background-color: #e5e7eb;
+            color: #0d1014 !important;
+            border-color: #e5e7eb;
+            text-decoration: none;
+          }
+        }
+      }
+
+      div.abstract.hidden.open,
+      div.bibtex.hidden.open {
+        background-color: #11151c;
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        border-radius: 2px;
+        margin-top: 0.85rem;
+        padding: 0.65rem 0.9rem;
+
+        p {
+          color: #b5bcc8;
+          font-size: 0.86rem;
+          line-height: 1.7;
+          margin: 0.25rem 0;
+        }
+      }
+
+      div.bibtex pre {
+        background-color: #0f1319;
+        color: #cbd5e1;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.78rem;
+        border-radius: 2px;
+      }
+    }
+  }
+}
+
+/* -----------------------------------------------------------------------------
+ * CV & Cards — Flat obsidian architectural framing
+ * -------------------------------------------------------------------------- */
+.card {
+  background-color: var(--global-card-bg-color) !important;
+  border: 1px solid var(--global-divider-color) !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+}
+
+.cv {
+  .card {
+    margin-bottom: 1.5rem;
+
+    .card-title {
+      font-family: "Cinzel", "Bodoni Moda", Georgia, serif;
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #e5e7eb;
+    }
+
+    .list-group-item {
+      background-color: transparent !important;
+      border-color: var(--global-divider-color) !important;
+      color: #c7cdd6;
+
+      .badge {
+        background-color: #1a202a !important;
+        color: #d1d5db !important;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 2px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.72rem;
+        font-weight: 400;
+      }
+    }
+  }
+}
+
+/* -----------------------------------------------------------------------------
+ * Social Section & Minimal Footer
+ * -------------------------------------------------------------------------- */
+.social {
+  margin-top: 3.5rem;
+  padding-top: 2.25rem;
+  border-top: 1px solid var(--global-divider-color);
+
+  .contact-icons {
+    font-size: 2.1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 0.85rem;
+
+    a {
+      border-bottom: none;
+      opacity: 0.72;
+      transition:
+        opacity 0.2s ease,
+        transform 0.2s ease;
+
+      &:hover {
+        opacity: 1;
+        transform: translateY(-2px);
+      }
+
+      i::before {
+        color: #d1d5db;
+      }
+    }
+  }
+
+  .contact-note {
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+    color: var(--global-text-color-light);
+  }
+}
+
+footer.sticky-bottom,
+footer.fixed-bottom {
+  background-color: var(--global-footer-bg-color);
+  border-top: 1px solid var(--global-divider-color);
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
+  color: var(--global-footer-text-color);
+
+  a {
+    color: var(--global-footer-link-color);
+    border-bottom: none;
+
+    &:hover {
+      color: #ffffff;
+    }
+  }
+}

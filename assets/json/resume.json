@@ -1,221 +1,169 @@
 {
   "basics": {
-    "name": "Albert Einstein",
-    "label": "Scientist",
+    "name": "Lin Qian",
+    "label": "Ph.D. Candidate in Embodied AI & 3D Vision",
     "image": "",
-    "email": "einstein@example.com",
-    "phone": "(912) 123-4567",
-    "summary": "A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time",
+    "email": "qianlin4work@gmail.com",
+    "summary": "Ph.D. candidate in Electrical and Electronic Engineering at The University of Manchester (advised by Prof. Hujun Yin) and Embodied AI Research Intern at TeleAI, focusing on agentic mobile manipulation, world models, vision-language-action/navigation, and 3D visual perception.",
     "location": {
-      "address": "2712 Broadway St",
-      "postalCode": "CA 94115",
-      "city": "San Francisco",
-      "countryCode": "US",
-      "region": "California"
+      "city": "Manchester",
+      "countryCode": "GB",
+      "region": "United Kingdom"
     },
-    "profiles": []
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "linqian99",
+        "url": "https://github.com/linqian99"
+      }
+    ]
   },
   "work": [
     {
-      "name": "Institute for Advanced Study, Princeton University",
-      "position": "Professor of Theoretical Physics",
-      "location": "Princeton University, NJ",
-      "startDate": "1933-01-01",
-      "endDate": "1955-01-01",
-      "summary": "Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.",
-      "highlights": ["Relativity", "Description 2."]
+      "name": "Institute of Artificial Intelligence, China Telecom (TeleAI)",
+      "position": "Embodied AI Research Intern",
+      "location": "Shanghai, China",
+      "startDate": "2026-01-01",
+      "endDate": "Present",
+      "summary": "Algorithm research, benchmark evaluation, and real-robot deployment for long-horizon mobile manipulation.",
+      "highlights": [
+        "Combined teacher distillation with simulation-snapshot execution verification to train a local 8B agent for low-latency retry-or-replan decisions (ActiveMoMa).",
+        "Co-built γ-Scape BenchForge task generation and physical verification, integrating 4 agent systems including CaP-X.",
+        "Deployed the simulation-trained 8B agent to Astribot S1 across 4 real-world tasks; deployed SAM 3 and grasping services on Jetson Orin with safety interlocks; integrated multi-view RGB-D and ROS 2 control for R1 Pro."
+      ]
     },
     {
-      "name": "California Institute of Technology",
-      "position": "Visiting Professor",
-      "location": "Pasadena, California, US",
-      "startDate": "1933-01-01",
-      "endDate": "1933-01-01",
-      "summary": "",
-      "highlights": ["Description 1.", "Description 2."]
-    },
-    {
-      "name": "Kaiser Wilhelm Institute for Physics",
-      "position": "Director",
-      "location": "Berlin, Germany",
-      "startDate": "1917-01-01",
-      "endDate": "1933-01-01",
-      "summary": "",
-      "highlights": []
-    },
-    {
-      "name": "Karl-Ferdinand University",
-      "position": "Professor of Theoretical Physics",
-      "location": "Prague, Czechoslovakia",
-      "startDate": "1911-01-01",
-      "endDate": "1917-01-01",
-      "summary": "",
-      "highlights": []
-    },
-    {
-      "name": "University of Zurich",
-      "position": "Associate Professor of Theoretical Physics",
-      "location": "Zurich, Switzerland",
-      "startDate": "1909-01-01",
-      "endDate": "1911-01-01",
-      "summary": "",
-      "highlights": []
-    }
-  ],
-  "volunteer": [
-    {
-      "organization": "People's Climate March",
-      "location": "Zurich, Switzerland",
-      "position": "Lead Organizer",
-      "startDate": "2014-04-01",
-      "endDate": "2015-07-01",
-      "summary": "Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.",
-      "highlights": ["Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march.", "Men of the year 2014 by Time magazine"]
+      "name": "SAIC Utopilot & Inceptio Technology",
+      "position": "Autonomous Driving Algorithm & Simulation Intern",
+      "location": "Shanghai, China",
+      "startDate": "2021-01-01",
+      "endDate": "2022-12-01",
+      "summary": "Perception, HD map quality inspection, and simulation testing for autonomous driving.",
+      "highlights": [
+        "Developed LiDAR point cloud segmentation and HD map quality checks in C++ / ROS / PCL.",
+        "Implemented CAN signal timeout tests with Simulink, CANoe, and VeriStand, and automated vehicle data analysis in Python."
+      ]
     }
   ],
   "education": [
     {
-      "institution": "University of Zurich",
-      "location": "Zurich, Switzerland",
-      "url": "https://www.uzh.ch/",
-      "area": "Physics",
-      "studyType": "PhD",
-      "startDate": "1900-01-01",
-      "endDate": "1905-01-01",
-      "score": "",
-      "courses": ["Theory of Relativity"],
-      "highlights": ["Description 1.", "Description 2."]
+      "institution": "The University of Manchester",
+      "location": "Manchester, UK",
+      "url": "https://www.manchester.ac.uk/",
+      "area": "Electrical and Electronic Engineering",
+      "studyType": "Ph.D.",
+      "startDate": "2024-09-01",
+      "endDate": "2027-08-01",
+      "highlights": [
+        "Advisor: Prof. Hujun Yin",
+        "Research Focus: Embodied AI, Agentic Mobile Manipulation, World Models, and 3D Vision"
+      ]
     },
     {
-      "institution": "Eidgenössische Technische Hochschule",
-      "location": "Zurich, Switzerland",
-      "area": "Physics",
-      "studyType": "Federal teaching diploma",
-      "startDate": "1896-01-01",
-      "endDate": "1900-01-01",
-      "score": "",
-      "courses": [],
-      "highlights": ["Description 1.", "Description 2."]
+      "institution": "The University of Manchester",
+      "location": "Manchester, UK",
+      "url": "https://www.manchester.ac.uk/",
+      "area": "Advanced Control and Systems Engineering",
+      "studyType": "M.Sc. (Distinction)",
+      "startDate": "2022-09-01",
+      "endDate": "2023-09-01",
+      "highlights": ["Neil Munro Prize for Best MSc Dissertation (2023)"]
+    },
+    {
+      "institution": "University of Strathclyde & Shanghai University of Electric Power",
+      "location": "Glasgow, UK & Shanghai, China",
+      "url": "https://www.strath.ac.uk/",
+      "area": "Electrical and Electronic Engineering",
+      "studyType": "B.Eng. (First-Class Honours)",
+      "startDate": "2019-09-01",
+      "endDate": "2021-06-01"
     }
   ],
   "awards": [
     {
-      "title": "Nobel Prize in Physics",
-      "date": "1921-11-01",
-      "awarder": "Royal Swedish Academy of Sciences",
-      "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
-      "summary": "The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'"
+      "title": "Neil Munro Prize (Best MSc Dissertation in ACSE)",
+      "date": "2023-09-01",
+      "awarder": "The University of Manchester",
+      "summary": "Awarded for the best M.Sc. dissertation in Advanced Control and Systems Engineering."
     },
     {
-      "title": "Max Planck Medal",
-      "date": "2029-01-01",
-      "awarder": "German Physical Society",
-      "summary": ""
-    }
-  ],
-  "certificates": [
-    {
-      "name": "Machine Learning",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-location-dot"
-    },
-    {
-      "name": "Quantum Computing",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-tag"
-    },
-    {
-      "name": "Quantum Information",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-envelope"
+      "title": "Oxford Machine Learning Summer School (OxML)",
+      "date": "2025-07-01",
+      "awarder": "AI for Global Goals & University of Oxford",
+      "summary": "Selected participant in the Deep Learning track."
     }
   ],
   "publications": [
     {
-      "name": "Zur Elektrodynamik bewegter Körper",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-06-30",
-      "url": "https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies",
-      "summary": "It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source."
+      "name": "ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation",
+      "publisher": "CVPR 2027 (Under Review)",
+      "releaseDate": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.03729",
+      "summary": "Verified recovery distillation for local 8B mobile manipulation agents with zero-shot sim-to-real transfer to Astribot S1."
     },
     {
-      "name": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-03-18",
-      "url": "https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt",
-      "summary": "In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921."
+      "name": "γ-Scape: An Agent-Centric World for Mobile Embodied Intelligence",
+      "publisher": "CVPR 2027 (Under Review)",
+      "releaseDate": "2026-11-01",
+      "url": "https://arxiv.org/abs/2611.27306",
+      "summary": "Agent-centric mobile manipulation simulation and benchmarking platform with 370 scenes, 11,073 objects, and 220 tasks."
     },
     {
-      "name": "Die Grundlage der allgemeinen Relativitätstheorie",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1916-03-20",
-      "url": "https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie",
-      "summary": "The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914)."
+      "name": "IntentionNav: A Benchmark for Intent-Driven Object Navigation from Implicit Human Instruction",
+      "publisher": "ICLR 2027 (Under Review)",
+      "releaseDate": "2026-05-01",
+      "url": "https://arxiv.org/abs/2605.23187",
+      "summary": "Diagnostic Isaac Sim benchmark evaluating implicit-intent object navigation across 176 scenes, 500 intents, and 2,000 instructions."
+    },
+    {
+      "name": "PinAny3D: Look, Then Measure with Metric Depth for Promptable 3D Detection",
+      "publisher": "CVPR 2027 (Under Review)",
+      "releaseDate": "2026-11-01",
+      "summary": "24K-parameter metric depth module elevating Omni3D text-prompted AP3D from 29.1 to 58.7 at 83.1 ms inference on H200."
+    },
+    {
+      "name": "SPDistill: Sparse Pruning-Aware Distillation for Efficient 3D Small Object Detection",
+      "publisher": "BMVC 2026",
+      "releaseDate": "2026-09-01",
+      "summary": "Pruning-aware distillation improving 1/4-channel sparse 3D student detectors by +4.40% mAP@0.25 on ScanNet."
+    },
+    {
+      "name": "USPDet3D: Hybrid Uncertainty-Aware Dynamic Spatial Pruning for Efficient 3D Small Object Detection",
+      "publisher": "IEEE ICIP 2026",
+      "releaseDate": "2026-09-01",
+      "summary": "Entropy-guided dynamic spatial pruning improving TO-SCENE-down mAP@0.25 by +2.85% with zero extra inference overhead."
     }
   ],
   "skills": [
     {
-      "name": "Physics",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
-      ]
+      "name": "Embodied Agents",
+      "icon": "fa-solid fa-robot",
+      "keywords": ["Code-as-Policy", "8B VLM SFT / DAgger / GRPO", "Skill Interfaces", "Active Recovery & Replanning"]
+    },
+    {
+      "name": "Real-Robot Deployment",
+      "icon": "fa-solid fa-microchip",
+      "keywords": ["Astribot S1", "R1 Pro", "ROS 2", "Jetson Orin", "SAM 3", "Safety Interlocks"]
+    },
+    {
+      "name": "Simulation & Benchmarks",
+      "icon": "fa-solid fa-cubes",
+      "keywords": ["Isaac Sim", "BEHAVIOR-1K", "Physical Task Verification", "Long-Horizon Evaluation"]
+    },
+    {
+      "name": "Algorithms & 3D Vision",
+      "icon": "fa-solid fa-code",
+      "keywords": ["Python", "PyTorch", "C++", "ROS", "PCL", "3D Object Detection", "Pruning & Distillation"]
     }
   ],
   "languages": [
     {
-      "language": "German",
-      "fluency": "Native speaker",
-      "icon": ""
+      "language": "Chinese",
+      "fluency": "Native"
     },
     {
       "language": "English",
-      "fluency": "Fluent",
-      "icon": ""
-    }
-  ],
-  "interests": [
-    {
-      "name": "Physics",
-      "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
-      ]
-    }
-  ],
-  "references": [
-    {
-      "name": "Professor John Doe",
-      "icon": "fa-solid fa-laptop",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit."
-    },
-    {
-      "name": "Professor Jane Smith",
-      "icon": "fa-solid fa-thumbtack",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit."
-    }
-  ],
-  "projects": [
-    {
-      "name": "Quantum Computing",
-      "summary": "Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.",
-      "highlights": ["Quantum Teleportation", "Quantum Cryptography"],
-      "startDate": "2018-01-01",
-      "endDate": "2018-01-01"
+      "fluency": "Professional working proficiency"
     }
   ]
 }

@@ -1,0 +1,60 @@
+/*******************************************************************************
+ * Dark Editorial Minimalist Theme (Obsidian & Cool Silver Palette)
+ * Local override of al_folio_core _sass/_themes.scss
+ ******************************************************************************/
+@use "variables" as v;
+
+:root,
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --global-bg-color: #0d1014;
+  --global-code-bg-color: #13171e;
+  --global-text-color: #d1d5db;
+  --global-text-color-light: #6b7280;
+  --global-theme-color: #e5e7eb;
+  --global-hover-color: #ffffff;
+  --global-hover-text-color: #0d1014;
+  --global-footer-bg-color: #0d1014;
+  --global-footer-text-color: #6b7280;
+  --global-footer-link-color: #9ca3af;
+  --global-distill-app-color: #9ca3af;
+  --global-divider-color: rgba(255, 255, 255, 0.08);
+  --global-card-bg-color: #11151c;
+  --global-highlight-color: #cbd5e1;
+  --global-back-to-top-bg-color: rgba(209, 213, 219, 0.12);
+  --global-back-to-top-text-color: #d1d5db;
+  --global-newsletter-bg-color: #11151c;
+  --global-newsletter-text-color: #d1d5db;
+
+  --global-tip-block: #9ca3af;
+  --global-tip-block-bg: #141922;
+  --global-tip-block-text: #d1d5db;
+  --global-tip-block-title: #f3f4f6;
+  --global-warning-block: #a1a1aa;
+  --global-warning-block-bg: #181a1f;
+  --global-warning-block-text: #d4d4d8;
+  --global-warning-block-title: #f4f4f5;
+  --global-danger-block: #9ca3af;
+  --global-danger-block-bg: #1c1619;
+  --global-danger-block-text: #e5e7eb;
+  --global-danger-block-title: #f3f4f6;
+
+  .only-light {
+    display: none;
+  }
+
+  .only-dark {
+    display: block;
+  }
+
+  #back-to-top {
+    color: var(--global-back-to-top-text-color);
+    background: var(--global-back-to-top-bg-color);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    bottom: v.$back-to-top-bottom;
+    right: v.$back-to-top-right;
+    height: v.$back-to-top-height;
+    width: v.$back-to-top-width;
+    z-index: v.$back-to-top-z-index;
+  }
+}
