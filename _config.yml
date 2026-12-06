@@ -550,7 +550,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "/assets/fonts/fonts.css?v=gloock"
+      fonts: "/assets/fonts/fonts.css?v=block"
   highlightjs:
     integrity:
       css:
